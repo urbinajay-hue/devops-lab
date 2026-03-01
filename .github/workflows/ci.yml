@@ -1,0 +1,23 @@
+name: DevOps Lab CI
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Show current branch
+        run: echo "Running CI on branch ${{ github.ref }}"
+
+      - name: List files
+        run: ls -la
