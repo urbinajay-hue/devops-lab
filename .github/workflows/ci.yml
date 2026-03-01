@@ -21,3 +21,5 @@ jobs:
 
       - name: List files
         run: ls -la
+      - name: Force failure
+        run: exit 1
